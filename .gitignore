@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.json
+debug_*.txt
+pytest_output*.txt
+ANALYSIS.md
